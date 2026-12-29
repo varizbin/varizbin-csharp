@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <PackageId>Varizbin.Sdk</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Varizbin</Authors>
+    <Description>Official zero-dependency C# / .NET SDK for Varizbin — automated card-to-card payment verification for Telegram and Bale bots.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://varizbin.ir</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/varizbin/varizbin-csharp</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>

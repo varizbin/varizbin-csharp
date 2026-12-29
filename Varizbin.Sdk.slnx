@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Varizbin.Sdk/Varizbin.Sdk.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Varizbin.Sdk.Tests/Varizbin.Sdk.Tests.csproj" />
+  </Folder>
+</Solution>
